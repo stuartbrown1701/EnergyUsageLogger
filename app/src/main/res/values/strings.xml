@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Energy Usage Logger</string>
+
+    <string name="electric">Electric</string>
+    <string name="gas">Gas</string>
+
+    <string name="electric_reading">Electric Reading (kWh):</string>
+    <string name="gas_reading">Gas Reading (m<sup><small>3</small></sup>):</string>
+    <string name="electric_reading_example">Example: 0001234</string>
+    <string name="gas_reading_example">Example: 01234</string>
+    <string name="new_year">New Year / Zero Delta</string>
+    <string name="save">Save</string>
+    <string name="previous_reading">Previous Reading: %1$s</string>
+
+    <string name="electric_history">Electric History (kWh)</string>
+    <string name="gas_history">Gas History (m<sup><small>3</small></sup>)</string>
+    <string name="about">About</string>
+
+    <string name="logo">Logo</string>
+    <string name="version">Version</string>
+    <string name="created_by">Created by Stu Brown</string>
+    <string name="thanks">Thanks for using!</string>
+    <string name="report_to">Please email any issues to:</string>
+    <string name="email">stubrowndev@gmail.com</string>
+
+    <string name="id">ID</string>
+    <string name="date">Date</string>
+    <string name="reading">Reading</string>
+    <string name="delta">Delta</string>
+    <string name="total_delta">Total</string>
+    <string name="delete">Delete</string>
+
+    <string name="confirmation">Confirmation</string>
+    <string name="are_you_sure">Delete the %1$s reading?\n\nAre you sure?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <string name="input_missing">Please enter the %1$s reading</string>
+    <string name="saved">Saved</string>
+    <string name="unexpected_error">Unexpected error</string>
+    <string name="item_clicked">Reading: %1$s</string>
+
+    <string name="zeroed">(New Year / Zeroed)</string>
+    <string name="total_delta_colon">Total: %1$s</string>
+
+    <string name="electric_filename">electric.txt</string>
+    <string name="gas_filename">gas.txt</string>
+</resources>
