@@ -1,2 +1,8 @@
 # EnergyUsageLogger
-Gas Eletric Usage Logger App
+
+Gas Electric Usage Logger App
+
+
+
+Created by Stu Brown in Android Studio and Java.
+
